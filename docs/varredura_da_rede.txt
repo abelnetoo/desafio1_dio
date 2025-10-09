@@ -1,0 +1,414 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-10-03 18:36 -03
+Initiating ARP Ping Scan at 18:36
+Scanning 255 hosts [1 port/host]
+Completed ARP Ping Scan at 18:36, 3.24s elapsed (255 total hosts)
+Initiating Parallel DNS resolution of 8 hosts. at 18:36
+Completed Parallel DNS resolution of 8 hosts. at 18:36, 0.00s elapsed
+Nmap scan report for 192.168.3.0 [host down]
+Nmap scan report for 192.168.3.2 [host down]
+Nmap scan report for 192.168.3.3 [host down]
+Nmap scan report for 192.168.3.5 [host down]
+Nmap scan report for 192.168.3.8 [host down]
+Nmap scan report for 192.168.3.9 [host down]
+Nmap scan report for 192.168.3.10 [host down]
+Nmap scan report for 192.168.3.11 [host down]
+Nmap scan report for 192.168.3.12 [host down]
+Nmap scan report for 192.168.3.13 [host down]
+Nmap scan report for 192.168.3.14 [host down]
+Nmap scan report for 192.168.3.15 [host down]
+Nmap scan report for 192.168.3.16 [host down]
+Nmap scan report for 192.168.3.17 [host down]
+Nmap scan report for 192.168.3.18 [host down]
+Nmap scan report for 192.168.3.19 [host down]
+Nmap scan report for 192.168.3.20 [host down]
+Nmap scan report for 192.168.3.21 [host down]
+Nmap scan report for 192.168.3.22 [host down]
+Nmap scan report for 192.168.3.23 [host down]
+Nmap scan report for 192.168.3.24 [host down]
+Nmap scan report for 192.168.3.25 [host down]
+Nmap scan report for 192.168.3.26 [host down]
+Nmap scan report for 192.168.3.27 [host down]
+Nmap scan report for 192.168.3.28 [host down]
+Nmap scan report for 192.168.3.29 [host down]
+Nmap scan report for 192.168.3.30 [host down]
+Nmap scan report for 192.168.3.31 [host down]
+Nmap scan report for 192.168.3.32 [host down]
+Nmap scan report for 192.168.3.33 [host down]
+Nmap scan report for 192.168.3.34 [host down]
+Nmap scan report for 192.168.3.35 [host down]
+Nmap scan report for 192.168.3.36 [host down]
+Nmap scan report for 192.168.3.37 [host down]
+Nmap scan report for 192.168.3.38 [host down]
+Nmap scan report for 192.168.3.39 [host down]
+Nmap scan report for 192.168.3.40 [host down]
+Nmap scan report for 192.168.3.41 [host down]
+Nmap scan report for 192.168.3.42 [host down]
+Nmap scan report for 192.168.3.43 [host down]
+Nmap scan report for 192.168.3.44 [host down]
+Nmap scan report for 192.168.3.45 [host down]
+Nmap scan report for 192.168.3.46 [host down]
+Nmap scan report for 192.168.3.47 [host down]
+Nmap scan report for 192.168.3.48 [host down]
+Nmap scan report for 192.168.3.49 [host down]
+Nmap scan report for 192.168.3.50 [host down]
+Nmap scan report for 192.168.3.51 [host down]
+Nmap scan report for 192.168.3.52 [host down]
+Nmap scan report for 192.168.3.53 [host down]
+Nmap scan report for 192.168.3.54 [host down]
+Nmap scan report for 192.168.3.55 [host down]
+Nmap scan report for 192.168.3.56 [host down]
+Nmap scan report for 192.168.3.57 [host down]
+Nmap scan report for 192.168.3.58 [host down]
+Nmap scan report for 192.168.3.59 [host down]
+Nmap scan report for 192.168.3.60 [host down]
+Nmap scan report for 192.168.3.61 [host down]
+Nmap scan report for 192.168.3.62 [host down]
+Nmap scan report for 192.168.3.63 [host down]
+Nmap scan report for 192.168.3.64 [host down]
+Nmap scan report for 192.168.3.65 [host down]
+Nmap scan report for 192.168.3.66 [host down]
+Nmap scan report for 192.168.3.67 [host down]
+Nmap scan report for 192.168.3.68 [host down]
+Nmap scan report for 192.168.3.69 [host down]
+Nmap scan report for 192.168.3.70 [host down]
+Nmap scan report for 192.168.3.71 [host down]
+Nmap scan report for 192.168.3.72 [host down]
+Nmap scan report for 192.168.3.73 [host down]
+Nmap scan report for 192.168.3.74 [host down]
+Nmap scan report for 192.168.3.75 [host down]
+Nmap scan report for 192.168.3.76 [host down]
+Nmap scan report for 192.168.3.77 [host down]
+Nmap scan report for 192.168.3.78 [host down]
+Nmap scan report for 192.168.3.81 [host down]
+Nmap scan report for 192.168.3.82 [host down]
+Nmap scan report for 192.168.3.83 [host down]
+Nmap scan report for 192.168.3.84 [host down]
+Nmap scan report for 192.168.3.85 [host down]
+Nmap scan report for 192.168.3.86 [host down]
+Nmap scan report for 192.168.3.87 [host down]
+Nmap scan report for 192.168.3.88 [host down]
+Nmap scan report for 192.168.3.89 [host down]
+Nmap scan report for 192.168.3.90 [host down]
+Nmap scan report for 192.168.3.91 [host down]
+Nmap scan report for 192.168.3.92 [host down]
+Nmap scan report for 192.168.3.93 [host down]
+Nmap scan report for 192.168.3.94 [host down]
+Nmap scan report for 192.168.3.95 [host down]
+Nmap scan report for 192.168.3.96 [host down]
+Nmap scan report for 192.168.3.97 [host down]
+Nmap scan report for 192.168.3.98 [host down]
+Nmap scan report for 192.168.3.99 [host down]
+Nmap scan report for 192.168.3.100 [host down]
+Nmap scan report for 192.168.3.101 [host down]
+Nmap scan report for 192.168.3.102 [host down]
+Nmap scan report for 192.168.3.103 [host down]
+Nmap scan report for 192.168.3.104 [host down]
+Nmap scan report for 192.168.3.105 [host down]
+Nmap scan report for 192.168.3.106 [host down]
+Nmap scan report for 192.168.3.108 [host down]
+Nmap scan report for 192.168.3.109 [host down]
+Nmap scan report for 192.168.3.110 [host down]
+Nmap scan report for 192.168.3.111 [host down]
+Nmap scan report for 192.168.3.112 [host down]
+Nmap scan report for 192.168.3.113 [host down]
+Nmap scan report for 192.168.3.116 [host down]
+Nmap scan report for 192.168.3.117 [host down]
+Nmap scan report for 192.168.3.118 [host down]
+Nmap scan report for 192.168.3.119 [host down]
+Nmap scan report for 192.168.3.120 [host down]
+Nmap scan report for 192.168.3.121 [host down]
+Nmap scan report for 192.168.3.122 [host down]
+Nmap scan report for 192.168.3.123 [host down]
+Nmap scan report for 192.168.3.124 [host down]
+Nmap scan report for 192.168.3.125 [host down]
+Nmap scan report for 192.168.3.126 [host down]
+Nmap scan report for 192.168.3.127 [host down]
+Nmap scan report for 192.168.3.128 [host down]
+Nmap scan report for 192.168.3.129 [host down]
+Nmap scan report for 192.168.3.130 [host down]
+Nmap scan report for 192.168.3.131 [host down]
+Nmap scan report for 192.168.3.132 [host down]
+Nmap scan report for 192.168.3.133 [host down]
+Nmap scan report for 192.168.3.134 [host down]
+Nmap scan report for 192.168.3.135 [host down]
+Nmap scan report for 192.168.3.136 [host down]
+Nmap scan report for 192.168.3.137 [host down]
+Nmap scan report for 192.168.3.138 [host down]
+Nmap scan report for 192.168.3.139 [host down]
+Nmap scan report for 192.168.3.140 [host down]
+Nmap scan report for 192.168.3.141 [host down]
+Nmap scan report for 192.168.3.142 [host down]
+Nmap scan report for 192.168.3.143 [host down]
+Nmap scan report for 192.168.3.144 [host down]
+Nmap scan report for 192.168.3.145 [host down]
+Nmap scan report for 192.168.3.146 [host down]
+Nmap scan report for 192.168.3.147 [host down]
+Nmap scan report for 192.168.3.148 [host down]
+Nmap scan report for 192.168.3.149 [host down]
+Nmap scan report for 192.168.3.150 [host down]
+Nmap scan report for 192.168.3.151 [host down]
+Nmap scan report for 192.168.3.152 [host down]
+Nmap scan report for 192.168.3.153 [host down]
+Nmap scan report for 192.168.3.154 [host down]
+Nmap scan report for 192.168.3.155 [host down]
+Nmap scan report for 192.168.3.156 [host down]
+Nmap scan report for 192.168.3.157 [host down]
+Nmap scan report for 192.168.3.158 [host down]
+Nmap scan report for 192.168.3.159 [host down]
+Nmap scan report for 192.168.3.160 [host down]
+Nmap scan report for 192.168.3.161 [host down]
+Nmap scan report for 192.168.3.162 [host down]
+Nmap scan report for 192.168.3.163 [host down]
+Nmap scan report for 192.168.3.164 [host down]
+Nmap scan report for 192.168.3.165 [host down]
+Nmap scan report for 192.168.3.166 [host down]
+Nmap scan report for 192.168.3.167 [host down]
+Nmap scan report for 192.168.3.168 [host down]
+Nmap scan report for 192.168.3.169 [host down]
+Nmap scan report for 192.168.3.170 [host down]
+Nmap scan report for 192.168.3.171 [host down]
+Nmap scan report for 192.168.3.172 [host down]
+Nmap scan report for 192.168.3.173 [host down]
+Nmap scan report for 192.168.3.174 [host down]
+Nmap scan report for 192.168.3.175 [host down]
+Nmap scan report for 192.168.3.176 [host down]
+Nmap scan report for 192.168.3.177 [host down]
+Nmap scan report for 192.168.3.178 [host down]
+Nmap scan report for 192.168.3.179 [host down]
+Nmap scan report for 192.168.3.180 [host down]
+Nmap scan report for 192.168.3.181 [host down]
+Nmap scan report for 192.168.3.182 [host down]
+Nmap scan report for 192.168.3.183 [host down]
+Nmap scan report for 192.168.3.184 [host down]
+Nmap scan report for 192.168.3.185 [host down]
+Nmap scan report for 192.168.3.186 [host down]
+Nmap scan report for 192.168.3.187 [host down]
+Nmap scan report for 192.168.3.188 [host down]
+Nmap scan report for 192.168.3.189 [host down]
+Nmap scan report for 192.168.3.190 [host down]
+Nmap scan report for 192.168.3.191 [host down]
+Nmap scan report for 192.168.3.192 [host down]
+Nmap scan report for 192.168.3.193 [host down]
+Nmap scan report for 192.168.3.194 [host down]
+Nmap scan report for 192.168.3.195 [host down]
+Nmap scan report for 192.168.3.196 [host down]
+Nmap scan report for 192.168.3.197 [host down]
+Nmap scan report for 192.168.3.198 [host down]
+Nmap scan report for 192.168.3.199 [host down]
+Nmap scan report for 192.168.3.200 [host down]
+Nmap scan report for 192.168.3.201 [host down]
+Nmap scan report for 192.168.3.202 [host down]
+Nmap scan report for 192.168.3.203 [host down]
+Nmap scan report for 192.168.3.204 [host down]
+Nmap scan report for 192.168.3.205 [host down]
+Nmap scan report for 192.168.3.206 [host down]
+Nmap scan report for 192.168.3.207 [host down]
+Nmap scan report for 192.168.3.208 [host down]
+Nmap scan report for 192.168.3.209 [host down]
+Nmap scan report for 192.168.3.210 [host down]
+Nmap scan report for 192.168.3.211 [host down]
+Nmap scan report for 192.168.3.212 [host down]
+Nmap scan report for 192.168.3.213 [host down]
+Nmap scan report for 192.168.3.214 [host down]
+Nmap scan report for 192.168.3.215 [host down]
+Nmap scan report for 192.168.3.216 [host down]
+Nmap scan report for 192.168.3.217 [host down]
+Nmap scan report for 192.168.3.218 [host down]
+Nmap scan report for 192.168.3.219 [host down]
+Nmap scan report for 192.168.3.220 [host down]
+Nmap scan report for 192.168.3.221 [host down]
+Nmap scan report for 192.168.3.222 [host down]
+Nmap scan report for 192.168.3.223 [host down]
+Nmap scan report for 192.168.3.224 [host down]
+Nmap scan report for 192.168.3.225 [host down]
+Nmap scan report for 192.168.3.226 [host down]
+Nmap scan report for 192.168.3.227 [host down]
+Nmap scan report for 192.168.3.228 [host down]
+Nmap scan report for 192.168.3.229 [host down]
+Nmap scan report for 192.168.3.230 [host down]
+Nmap scan report for 192.168.3.231 [host down]
+Nmap scan report for 192.168.3.232 [host down]
+Nmap scan report for 192.168.3.233 [host down]
+Nmap scan report for 192.168.3.234 [host down]
+Nmap scan report for 192.168.3.235 [host down]
+Nmap scan report for 192.168.3.236 [host down]
+Nmap scan report for 192.168.3.237 [host down]
+Nmap scan report for 192.168.3.238 [host down]
+Nmap scan report for 192.168.3.239 [host down]
+Nmap scan report for 192.168.3.240 [host down]
+Nmap scan report for 192.168.3.241 [host down]
+Nmap scan report for 192.168.3.242 [host down]
+Nmap scan report for 192.168.3.243 [host down]
+Nmap scan report for 192.168.3.244 [host down]
+Nmap scan report for 192.168.3.245 [host down]
+Nmap scan report for 192.168.3.246 [host down]
+Nmap scan report for 192.168.3.247 [host down]
+Nmap scan report for 192.168.3.248 [host down]
+Nmap scan report for 192.168.3.249 [host down]
+Nmap scan report for 192.168.3.250 [host down]
+Nmap scan report for 192.168.3.251 [host down]
+Nmap scan report for 192.168.3.252 [host down]
+Nmap scan report for 192.168.3.253 [host down]
+Nmap scan report for 192.168.3.254 [host down]
+Nmap scan report for 192.168.3.255 [host down]
+Initiating Parallel DNS resolution of 1 host. at 18:36
+Completed Parallel DNS resolution of 1 host. at 18:36, 0.00s elapsed
+Initiating SYN Stealth Scan at 18:36
+Scanning 8 hosts [1000 ports/host]
+Discovered open port 111/tcp on 192.168.3.114
+Discovered open port 5900/tcp on 192.168.3.114
+Discovered open port 25/tcp on 192.168.3.114
+Discovered open port 21/tcp on 192.168.3.114
+Discovered open port 3306/tcp on 192.168.3.114
+Discovered open port 445/tcp on 192.168.3.114
+Discovered open port 53/tcp on 192.168.3.114
+Discovered open port 53/tcp on 192.168.3.1
+Discovered open port 139/tcp on 192.168.3.114
+Discovered open port 80/tcp on 192.168.3.114
+Discovered open port 23/tcp on 192.168.3.114
+Discovered open port 80/tcp on 192.168.3.1
+Discovered open port 443/tcp on 192.168.3.1
+Discovered open port 22/tcp on 192.168.3.114
+Discovered open port 9080/tcp on 192.168.3.6
+Discovered open port 9080/tcp on 192.168.3.7
+Discovered open port 2121/tcp on 192.168.3.114
+Discovered open port 1097/tcp on 192.168.3.7
+Discovered open port 1067/tcp on 192.168.3.7
+Discovered open port 513/tcp on 192.168.3.114
+Discovered open port 1098/tcp on 192.168.3.6
+Discovered open port 512/tcp on 192.168.3.114
+Discovered open port 3000/tcp on 192.168.3.6
+Discovered open port 3000/tcp on 192.168.3.7
+Discovered open port 2049/tcp on 192.168.3.114
+Discovered open port 6667/tcp on 192.168.3.114
+Discovered open port 8009/tcp on 192.168.3.114
+Discovered open port 7000/tcp on 192.168.3.7
+Discovered open port 7000/tcp on 192.168.3.6
+Discovered open port 514/tcp on 192.168.3.114
+Discovered open port 49152/tcp on 192.168.3.7
+Discovered open port 5432/tcp on 192.168.3.114
+Discovered open port 49152/tcp on 192.168.3.6
+Discovered open port 1524/tcp on 192.168.3.114
+Discovered open port 3001/tcp on 192.168.3.7
+Discovered open port 3001/tcp on 192.168.3.6
+Discovered open port 6000/tcp on 192.168.3.114
+Discovered open port 8180/tcp on 192.168.3.114
+Discovered open port 1099/tcp on 192.168.3.114
+Discovered open port 1074/tcp on 192.168.3.6
+Completed SYN Stealth Scan against 192.168.3.114 in 1.01s (7 hosts left)
+Completed SYN Stealth Scan against 192.168.3.1 in 1.02s (6 hosts left)
+Completed SYN Stealth Scan against 192.168.3.6 in 1.02s (5 hosts left)
+Completed SYN Stealth Scan against 192.168.3.7 in 1.02s (4 hosts left)
+Increasing send delay for 192.168.3.79 from 0 to 5 due to 11 out of 12 dropped probes since last increase.
+Increasing send delay for 192.168.3.4 from 0 to 5 due to 11 out of 25 dropped probes since last increase.
+Increasing send delay for 192.168.3.4 from 5 to 10 due to max_successful_tryno increase to 4
+Increasing send delay for 192.168.3.79 from 5 to 10 due to max_successful_tryno increase to 4
+Discovered open port 1104/tcp on 192.168.3.80
+Completed SYN Stealth Scan against 192.168.3.107 in 25.73s (3 hosts left)
+Discovered open port 49152/tcp on 192.168.3.80
+Completed SYN Stealth Scan against 192.168.3.80 in 34.76s (2 hosts left)
+Completed SYN Stealth Scan against 192.168.3.79 in 41.49s (1 host left)
+Completed SYN Stealth Scan at 18:37, 43.15s elapsed (8000 total ports)
+Nmap scan report for 192.168.3.1
+Host is up (0.0073s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT    STATE SERVICE
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+MAC Address: 28:48:E7:9B:FE:7F (Huawei Device)
+
+Nmap scan report for 192.168.3.4
+Host is up (0.0040s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE    SERVICE
+5060/tcp filtered sip
+MAC Address: AA:98:82:9A:1B:23 (Unknown)
+
+Nmap scan report for 192.168.3.6
+Host is up (0.0100s latency).
+Not shown: 993 closed tcp ports (reset)
+PORT      STATE SERVICE
+1074/tcp  open  warmspotMgmt
+1098/tcp  open  rmiactivation
+3000/tcp  open  ppp
+3001/tcp  open  nessus
+7000/tcp  open  afs3-fileserver
+9080/tcp  open  glrpc
+49152/tcp open  unknown
+MAC Address: F0:86:20:C1:52:04 (Arcadyan)
+
+Nmap scan report for 192.168.3.7
+Host is up (0.011s latency).
+Not shown: 993 closed tcp ports (reset)
+PORT      STATE SERVICE
+1067/tcp  open  instl_boots
+1097/tcp  open  sunclustermgr
+3000/tcp  open  ppp
+3001/tcp  open  nessus
+7000/tcp  open  afs3-fileserver
+9080/tcp  open  glrpc
+49152/tcp open  unknown
+MAC Address: 0C:8E:29:06:7C:CA (Arcadyan)
+
+Nmap scan report for 192.168.3.79
+Host is up (0.0029s latency).
+All 1000 scanned ports on 192.168.3.79 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: D2:6B:16:46:03:54 (Unknown)
+
+Nmap scan report for 192.168.3.80
+Host is up (0.00020s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT      STATE SERVICE
+1104/tcp  open  xrl
+49152/tcp open  unknown
+MAC Address: C4:E9:84:13:BA:39 (TP-Link Technologies)
+
+Nmap scan report for 192.168.3.107
+Host is up (0.0054s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE    SERVICE
+5060/tcp filtered sip
+MAC Address: 2E:4E:05:70:89:B8 (Unknown)
+
+Nmap scan report for 192.168.3.114
+Host is up (0.00023s latency).
+Not shown: 977 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+23/tcp   open  telnet
+25/tcp   open  smtp
+53/tcp   open  domain
+80/tcp   open  http
+111/tcp  open  rpcbind
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+512/tcp  open  exec
+513/tcp  open  login
+514/tcp  open  shell
+1099/tcp open  rmiregistry
+1524/tcp open  ingreslock
+2049/tcp open  nfs
+2121/tcp open  ccproxy-ftp
+3306/tcp open  mysql
+5432/tcp open  postgresql
+5900/tcp open  vnc
+6000/tcp open  X11
+6667/tcp open  irc
+8009/tcp open  ajp13
+8180/tcp open  unknown
+MAC Address: 08:00:27:3D:79:FC (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+
+Initiating SYN Stealth Scan at 18:37
+Scanning 192.168.3.115 [1000 ports]
+Completed SYN Stealth Scan at 18:37, 0.04s elapsed (1000 total ports)
+Nmap scan report for 192.168.3.115
+Host is up (0.0000050s latency).
+All 1000 scanned ports on 192.168.3.115 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Read data files from: /usr/share/nmap
+Nmap done: 256 IP addresses (9 hosts up) scanned in 46.63 seconds
+           Raw packets sent: 10721 (463.596KB) | Rcvd: 9049 (366.020KB)

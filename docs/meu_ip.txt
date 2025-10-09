@@ -1,0 +1,20 @@
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.3.117  netmask 255.255.255.0  broadcast 192.168.3.255
+        inet6 fd28:48e7:9bfe:7f00:fe5a:ef64:6f30:964f  prefixlen 64  scopeid 0x0<global>
+        inet6 fe80::a00:27ff:fea4:813e  prefixlen 64  scopeid 0x20<link>
+        inet6 fd28:48e7:9bfe:7f00:a00:27ff:fea4:813e  prefixlen 64  scopeid 0x0<global>
+        ether 08:00:27:a4:81:3e  txqueuelen 1000  (Ethernet)
+        RX packets 62220  bytes 18277134 (17.4 MiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 36477  bytes 3153030 (3.0 MiB)
+        TX errors 0  dropped 4 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Loopback Local)
+        RX packets 4112  bytes 181112 (176.8 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 4112  bytes 181112 (176.8 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+

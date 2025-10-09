@@ -1,0 +1,4 @@
+root
+Welcome123
+msfadmin
+password
